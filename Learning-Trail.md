@@ -1,3 +1,11 @@
+## 11.04.2013 · Solving 4Clojure problems with David
+
+Stormy evening in Geneva 
+
+* [Problem 92](http://www.4clojure.com/problem/92) «Read Roman numerals» [Take One](https://gist.github.com/david-demainlalune/5367378) [Take Two](https://gist.github.com/david-demainlalune/5367522)
+* [Problem 46](http://www.4clojure.com/problem/46) «Flipping out» [Take One](https://gist.github.com/david-demainlalune/5367088)
+* [Problem 62](http://www.4clojure.com/problem/62) «Re-implement Iterate» [Take One + Take Two](https://gist.github.com/david-demainlalune/5366970)
+
 ## 06-08.04.2013 · A week-end in Neuchâtel, exploring Clojure with Patrick
 
 Cloudy weather, clear sky, perfect weather for study
