@@ -1,0 +1,48 @@
+## Discovering the language
+
+* [Clojure Cheatsheet](http://clojure.org/cheatsheet)
+* [Introduction to Clojure](http://clojure-doc.org/articles/tutorials/introduction.html) (Clojure Doc)
+* [Leiningen Tutorial](https://github.com/technomancy/leiningen/blob/stable/doc/TUTORIAL.md)
+* [Clojure Koans](http://clojurekoans.com/)
+* [4 Clojure](http://4clojure.org/)
+* [Euler Clojure](http://clojure-euler.wikispaces.com)
+
+## Minimal toolset
+
+* [Leiningen](http://leiningen.org/) Build tool
+* [Clooj IDE](http://dev.clojure.org/display/doc/getting+started+with+Clooj) with REPL
+* [Light Table](http://www.lighttable.com/)
+
+## A few resources to build an application
+
+* [Compojure + Ring](http://clojure-doc.org/articles/tutorials/basic_web_development.html) Web framework
+* [Korma](http://sqlkorma.com/) a DSL to work with RDBMs 
+* [ClojureScript](https://github.com/clojure/clojurescript/wiki) a subset of Clojure that translates to JavaScript
+* [Enlive](https://github.com/cgrand/enlive) a selector-based (à la CSS) templating library
+
+## A few good articles on fundamentals
+
+* [Clojure Libs and Namespaces](http://blog.8thlight.com/colin-jones/2010/12/05/clojure-libs-and-namespaces-require-use-import-and-ns.html) (require, use, import, and ns)
+* [Notes on Clojure Sequence Implementations](http://bpeirce.me/clojure-sequence-implementations.html)
+* [Clojure: Destructuring](http://blog.jayfields.com/2010/07/clojure-destructuring.html)
+
+## The exciting enterprise technologies
+
+* [Datomic](http://www.datomic.com/)
+* [Storm](http://www.infoq.com/presentations/Storm-Distributed-and-Fault-tolerant-Real-time-Computation)
+
+## Reference books
+
+* [Clojure Programming](http://www.clojurebook.com/) _Emerick, Carper, Grand_, O'Reilly
+* [Programming Clojure](http://pragprog.com/book/shcloj2/programming-clojure) _Stuart Halloway_, Pragmatic Programmers -- up to Clojure 1.3 only
+* [Clojure Cookbook](http://www.gettingclojure.com/cookbook:clojure-cookbook) online community resource
+* [The Joy of Clojure](http://www.joyofclojure.com/) _Fogus, Chouser_, Manning
+
+## Exploration paths
+
+* [Midje](https://github.com/marick/Midje/wiki) / [SpeCLJ](http://speclj.com/) TDD/BDD frameworks
+* [Compojure](https://github.com/weavejester/compojure/wiki) / [Ring](https://github.com/ring-clojure/ring)
+* [clj-record](https://github.com/duelinmarkers/clj-record) / [ClojureQL](http://clojureql.org/) / [Korma](http://sqlkorma.com/) 
+* [Enlive](https://github.com/cgrand/enlive)
+* [ClojureScript](https://github.com/clojure/clojurescript/wiki)
+* [Javelin](https://github.com/tailrecursion/javelin) Spreadsheet-like Functional Reactive Programming (FRP) in ClojureScript 
