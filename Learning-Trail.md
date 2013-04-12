@@ -2,6 +2,7 @@
 
 Stormy evening in Geneva 
 
+* [Problem 126](http://www.4clojure.com/problem/126) «Through the Looking Class (Brain teaser)» [Take One](https://gist.github.com/olange/5369851)
 * [Problem 92](http://www.4clojure.com/problem/92) «Read Roman numerals» [Take One](https://gist.github.com/david-demainlalune/5367378), [Take Two](https://gist.github.com/david-demainlalune/5367522), [Take Three](https://gist.github.com/olange/5368003)
 * [Problem 62](http://www.4clojure.com/problem/62) «Re-implement Iterate» [Take One + Take Two](https://gist.github.com/david-demainlalune/5366970)
 * [Problem 46](http://www.4clojure.com/problem/46) «Flipping out» [Take One](https://gist.github.com/david-demainlalune/5367088)
