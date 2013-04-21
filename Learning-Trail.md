@@ -1,6 +1,8 @@
-## 20.04.2013 · A day in Zürich, learning Clojure and discussing with Robert
+## 20.04.2013 · A day in Zürich, drawing, studying Clojure and discussing with Robert
 
-Nice discussion with Robert in Viadukt Restaurant, under the arches, near Freitag's containers, about creative endeavors and life paths; "one should do its creative work with passion and perfectionism -- today we have the means to reach those who might be interested; even if its the 0.002% of some reference population" stated Robert. I agreed: "Do anything that is you, that you care about, and you're interested in; do it completely; even if it does not reach out many people, it will have meaning, because it is you; and it'll bring you somewhere else, further in the unpexected" Interestingly enough, the question of earning money was almost left out.
+Nice discussion with Robert in Viadukt Restaurant, under the arches, near Freitag's containers, about creative endeavors and life paths; "one should do its creative work with passion and perfectionism -- today we have the means to reach those who might be interested; even if its the 0.002% of some reference population" stated Robert. I agreed: "do anything that is you, you care about, and you're interested in; do it completely; even if it does not reach out many people, it will have meaning, because it is you; and it'll bring you somewhere else, further in the unpexected" Interestingly enough, the question of earning money was almost left out.
+
+I also learnt about [SixSQ Slip Stream](http://sixsq.com/products/slipstream.html), for automated, on-demand, creation of multi-machine runtime environments, versioning the creation of custom machine images based on certified base images. Robert works indeed with Marc-Elian, who initiated this project. 
 
 * Watched Peepcode's screencast [Functional Programming with Clojure](https://peepcode.com/products/functional-programming-with-clojure) ([direct link](http://bit.ly/ZBrcFO)) video, 65 min.; interesting introduction to references and transactional updates to vars in a simple multiplayer/multithreaded game.
 
