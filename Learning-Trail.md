@@ -1,3 +1,8 @@
+## 29.04.2013 · Unimail, Geneva, reading CSV files in our LazyDB and generating project documentation with Patrick
+
+* Generating documentation with [Codox](https://github.com/weavejester/codox) and [Marginalia](https://github.com/fogus/marginalia)
+* Reading CSV files with [clojure.data.csv](https://github.com/clojure/data.csv)
+
 ## 20.04.2013 · A day in Zürich, drawing, studying Clojure and discussing with Robert
 
 Nice discussion with Robert in Viadukt Restaurant, under the arches, near Freitag's containers, about creative endeavors and life paths; "one should do its creative work with passion and perfectionism -- today we have the means to reach those who might be interested; even if its the 0.002% of some reference population" stated Robert. I agreed: "do anything that is you, you care about, and you're interested in; do it completely; even if it does not reach out many people, it will have meaning, because it is you; and it'll bring you somewhere else, further in the unpexected" Interestingly enough, the question of earning money was almost left out.
