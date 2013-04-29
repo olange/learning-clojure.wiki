@@ -10,6 +10,7 @@
 ## Minimal toolset
 
 * [Leiningen](http://leiningen.org/) Build tool
+* [Codox](https://github.com/weavejester/codox) and [Marginalia](https://github.com/fogus/marginalia) to generate the documentation of a project
 * [Clooj IDE](http://dev.clojure.org/display/doc/getting+started+with+Clooj) with REPL
 * [Light Table](http://www.lighttable.com/)
 
