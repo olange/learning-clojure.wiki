@@ -47,3 +47,4 @@
 * [Enlive](https://github.com/cgrand/enlive)
 * [ClojureScript](https://github.com/clojure/clojurescript/wiki)
 * [Javelin](https://github.com/tailrecursion/javelin) Spreadsheet-like Functional Reactive Programming (FRP) in ClojureScript 
+* [Building a Database-Backed Clojure Web Application](https://devcenter.heroku.com/articles/clojure-web-application)
