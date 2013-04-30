@@ -6,6 +6,7 @@
 * [4 Clojure](http://4clojure.org/), [Clojure Koans](http://clojurekoans.com/), [Euler Clojure](http://clojure-euler.wikispaces.com)
 * [Clojure resources](https://gist.github.com/teropa/5346635) Extensive collection of articles, talks, books, vidéos
 * [Learn Clojure](http://learn-clojure.com/clojure_videos.html) Curated collection of videos, books, tutorials and community resources
+* [19-parts free Clojure programming course](https://www.udemy.com/draft/27593/)
 
 ## Minimal toolset
 
