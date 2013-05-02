@@ -1,7 +1,7 @@
 ## 02.05.2013 · Brown Bag with Patrick / Gōng-fu I/O with David+Andreas
 
 * [4Clojure](http://www.4clojure.com/problems) Problems 1-23
-* [4Clojure](http://www.4clojure.com/problems) Problems 24-
+* [4Clojure](http://www.4clojure.com/problems) Problems 24-27
 * Installed [LightTable 0.4.1](http://www.lighttable.com/) _4Clojure problem on the left, within a browser tab, Clojure Instarepl on the right: great!_
 
 ## 29.04.2013 · Unimail, Geneva · Reading CSV files in DB and project doc with Patrick
