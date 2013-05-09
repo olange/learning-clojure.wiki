@@ -6,7 +6,7 @@
 
 ### 06.05.2013 · Clojurassic Group meeting in Geneva
 
-* Learning to know each other (Stéphane, Patrick, Robert, Cióran, Chrislain, Jacques, Vincent, Olivier)
+* Learning to know each other (Stéphane, Robert, Marc-Elian, Cióran, Chrislain, Jacques, Vincent, Patrick, Olivier)
 * Pair programming with Vincent: the absolute minimum of Clojure and a few 4Clojure exercices
 
 ### 02.05.2013 · Brown Bag with Patrick · Gōng-fu I/O alone
