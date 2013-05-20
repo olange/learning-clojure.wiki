@@ -49,3 +49,4 @@
 * [ClojureScript](https://github.com/clojure/clojurescript/wiki)
 * [Javelin](https://github.com/tailrecursion/javelin) Spreadsheet-like Functional Reactive Programming (FRP) in ClojureScript 
 * [Building a Database-Backed Clojure Web Application](https://devcenter.heroku.com/articles/clojure-web-application)
+* [Logs as Data](http://www.youtube.com/watch?v=rpmc-wHFUBs) _Mark McGranaghan, vidéo, 24 min._
