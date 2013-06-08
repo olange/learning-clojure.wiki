@@ -1,3 +1,9 @@
+### 08.06.2013 · Geneva, resumed my study of Clojure
+
+* [Programming Clojure Book](http://pragprog.com/book/shcloj2/programming-clojure): re-read the start of and finished chap. 3 ‹Unifying Data with Sequences›
+* [edn · extensible data notation](https://github.com/edn-format/edn) the spec that describes edn, «a superset of which being used by Clojure to represent programs, and being used by Datomic and other applications as a data transfer format [...]»
+* [Clojure Set API](http://clojure.github.io/clojure/clojure.set-api.html)
+
 ### 09.05.2013 · Geneva, studying Clojure
 
 * [Programming Clojure Book](http://pragprog.com/book/shcloj2/programming-clojure): finished chap. 2 ‹Exploring Clojure› and started chap. 3 ‹Unifying Data with Sequences›
