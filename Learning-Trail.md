@@ -1,10 +1,11 @@
-### 08.06.2013 · Geneva, resuming my study of Clojure
+### 08.06.2013 · Geneva, studying Clojure
 
-May was a passionate and busy month, spent managing, travelling to Zürich supporting brave users, which kept me from studying; this saturday afternoon, I sat under an old tree, in the old town, at the terrace of Café du Perron, quietly enjoying the soft wind, falling leaves, warm coffee and reading...
+May was a passionate and busy month, with little room for studying; this saturday afternoon, I sat under an old tree, in the old town, at the terrace of Café du Perron, quietly enjoying the soft wind, falling leaves, warm coffee and reading...
 
 * [Programming Clojure Book](http://pragprog.com/book/shcloj2/programming-clojure): re-read the start of and finished chap. 3 ‹Unifying Data with Sequences›
 * [edn · extensible data notation](https://github.com/edn-format/edn) the spec that describes edn, «a superset of which being used by Clojure to represent programs, and being used by Datomic and other applications as a data transfer format [...]»
 * [Clojure Set API](http://clojure.github.io/clojure/clojure.set-api.html)
+* [Clojure Inside Out](http://vplayer.oreilly.com/?video_product=urn%3Ax-domain%3Aoreilly.com%3Aproduct%3A0636920030423.VIDEO) video by Neil Ford and Stuart Halloway; watched chap. 1 ‹Introduction›
 
 ### 27.05 and 03.06.2013 · Clojurassic Group meeting in Geneva
 
