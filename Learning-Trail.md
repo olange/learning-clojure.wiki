@@ -2,6 +2,7 @@
 
 * [Midje · A tutorial introduction](https://github.com/marick/Midje/wiki/A-tutorial-introduction) _Midje seems widely in use by and has many supporting plugins; less familiar to me; has an_ autotest _feature `lein midje :autotest` as well as a mixed REPL/autotest feature `lein repl; (use 'midje.repl); (autotest)`; nice_
 * [Midje · The idea behind top down development](https://github.com/marick/Midje/wiki/The-idea-behind-top-down-development) 
+* [Stereotype](https://github.com/josephwilk/stereotype) _a Clojure library for providing a clean way of setting up test data; nice_
 * [Speclj · Tutorial](http://speclj.com/tutorial) _RSpec like testing framework, which I am familiar with; has an_ autotest _feature `lein spec -a`_
 * [ClojureGiven](https://github.com/ckirkendall/ClojureGiven) _ClojureGiven is a port of Jim Weirich's rspec-given BDD test framework to Clojure (Given/When/Then notation)_
 * [Clojure Lazytest](https://github.com/stuartsierra/lazytest) _provides auto-replaying of tests when source files change; not under active development anymore, but feature available to Midje_
