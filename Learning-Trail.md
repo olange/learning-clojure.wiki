@@ -1,6 +1,7 @@
 ### 31.07.2013 · Neuchâtel, looking for a test framework
 
-* [Midje · A tutorial introduction](https://github.com/marick/Midje/wiki/A-tutorial-introduction) _seems widely adopted by and has many supporting plugins; less familiar to me; has an_ autotest _feature (`lein midje :autotest`)_ 
+* [Midje · A tutorial introduction](https://github.com/marick/Midje/wiki/A-tutorial-introduction) _Midje seems widely in use by and has many supporting plugins; less familiar to me; has an_ autotest _feature (`lein midje :autotest`) as well as a mixed REPL/autotest feature; nice_
+* [Midje · The idea behind top down development](https://github.com/marick/Midje/wiki/The-idea-behind-top-down-development) 
 * [Speclj · Tutorial](http://speclj.com/tutorial) _RSpec like testing framework, which I am familiar with; has an_ autotest _feature (`lein spec -a`)_
 * [Clojure Lazytest](https://github.com/stuartsierra/lazytest) _provides auto-replaying of tests when source files change; not under active development anymore, but feature available to Midje_
 * [Leiningen Profiles](https://github.com/technomancy/leiningen/blob/master/doc/PROFILES.md) _how to declare plugins, such as Lein-Midje or Lein-PPrint, in a global user profile (`~/.lein/profiles.clj`)_
