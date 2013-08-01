@@ -7,6 +7,7 @@
 * [Clojure resources](https://gist.github.com/teropa/5346635) Extensive collection of articles, talks, books, vidéos
 * [Learn Clojure](http://learn-clojure.com/clojure_videos.html) Curated collection of videos, books, tutorials and community resources
 * [19-parts free Clojure programming course](https://www.udemy.com/draft/27593/)
+* [Clojure Style Guide](https://github.com/bbatsov/clojure-style-guide)
 
 ## Minimal toolset
 
