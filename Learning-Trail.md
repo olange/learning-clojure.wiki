@@ -1,3 +1,16 @@
+### 31.07.2013 · Neuchâtel, looking for a test framework
+
+* [Midje · A tutorial introduction](https://github.com/marick/Midje/wiki/A-tutorial-introduction) _seems widely adopted by and has many supporting plugins; less familiar to me; has the _autotest_ feature, which I was looking for_ 
+* [Speclj · Tutorial](http://speclj.com/tutorial) _RSpec like testing framework, which I am familiar with_
+* [Clojure Lazytest](https://github.com/stuartsierra/lazytest) _provides auto-replaying of tests when source files change; not under active development anymore, but feature available to Midje_
+* [Leiningen Profiles](https://github.com/technomancy/leiningen/blob/master/doc/PROFILES.md) _how to declare plugins, such as Lein-Midje or Lein-PPrint, in a global user profile (`~/.lein/profiles.clj`)_
+
+### TODO
+
+* Session Clojurassic
+* Toolbox
+* Suite lecture
+
 ### 08.06.2013 · Geneva, studying Clojure
 
 May was a passionate and busy month, with little room for studying; this saturday afternoon, I sat under an old tree, in the old town, at the terrace of Café du Perron, quietly enjoying the soft wind, falling leaves, warm coffee and reading...
