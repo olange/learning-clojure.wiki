@@ -16,6 +16,7 @@
 * [Leiningen Pretty Print](https://github.com/technomancy/leiningen/tree/master/lein-pprint) _pretty-print a representation of the project map; useful for debugging a project, especially the effect of various profiles being applied_
 * [Codox plug-in](https://github.com/weavejester/codox)
 * [Marginalia plug-in](https://github.com/fogus/lein-marginalia)
+* [clj-stacktrace](https://github.com/mmcgrana/clj-stacktrace) _to print nice stack traces_
 
 ## Community
 
