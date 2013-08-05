@@ -1,3 +1,8 @@
+### 05.08.2013 · Neuchâtel, studying
+
+* [Programming Clojure Book](http://pragprog.com/book/shcloj2/programming-clojure): read chap. 6 ‹Protocols and Datatypes›
+* Study of [clj-time](https://github.com/clj-time/clj-time), [Clojurewerkz Money](https://github.com/clojurewerkz/money), [Joda Time](http://joda-time.sourceforge.net) and [Joda Money](http://joda-money.sourceforge.net) librairies
+
 ### 31.07.2013 · Neuchâtel, looking for a test framework
 
 * [Midje · A tutorial introduction](https://github.com/marick/Midje/wiki/A-tutorial-introduction) _Midje seems widely in use by and has many supporting plugins; less familiar to me; has an_ autotest _feature `lein midje :autotest` as well as a mixed REPL/autotest feature `lein repl; (use 'midje.repl); (autotest)`; nice_
