@@ -52,4 +52,4 @@
 * [Building a Database-Backed Clojure Web Application](https://devcenter.heroku.com/articles/clojure-web-application)
 * [Logs as Data](http://www.youtube.com/watch?v=rpmc-wHFUBs) _Mark McGranaghan, vidéo, 24 min._
 * [Clojure/core.typed](https://github.com/clojure/core.typed) _an optional type system for Clojure_
-* [james-henderson/nomad(https://github.com/james-henderson/nomad) _A Clojure library designed to allow Clojure configuration to travel between hosts_
+* [james-henderson/nomad](https://github.com/james-henderson/nomad) _A Clojure library designed to allow Clojure configuration to travel between hosts_
