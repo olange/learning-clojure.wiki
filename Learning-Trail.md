@@ -1,6 +1,6 @@
 ### 20.08.2013 · Neuchâtel, studying
 
-* Generating entity unique IDs: [Generating Unique IDs (Clojure Cookbook)](https://github.com/clojure-cookbook/clojure-cookbook/blob/master/primitive-data/math/uuids/uuids.asciidoc), [squuid tradeoffs? (DAtomic Google Group](https://groups.google.com/forum/#!topic/datomic/j-mknmVo110)
+* Generating entity unique IDs: [Generating Unique IDs](https://github.com/clojure-cookbook/clojure-cookbook/blob/master/primitive-data/math/uuids/uuids.asciidoc) (Clojure Cookbook), [squuid tradeoffs?](https://groups.google.com/forum/#!topic/datomic/j-mknmVo110) (DAtomic Google Group)
 
 ### 05-07.08.2013 · Neuchâtel, studying
 
