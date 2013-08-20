@@ -1,6 +1,10 @@
-### 05.08.2013 · Neuchâtel, studying
+### 20.08.2013 · Neuchâtel, studying
 
-* [Programming Clojure Book](http://pragprog.com/book/shcloj2/programming-clojure): read chap. 6 ‹Protocols and Datatypes›
+* Generating entity unique IDs: [Generating Unique IDs (Clojure Cookbook)](https://github.com/clojure-cookbook/clojure-cookbook/blob/master/primitive-data/math/uuids/uuids.asciidoc), [squuid tradeoffs? (DAtomic Google Group](https://groups.google.com/forum/#!topic/datomic/j-mknmVo110)
+
+### 05-07.08.2013 · Neuchâtel, studying
+
+* [Programming Clojure Book](http://pragprog.com/book/shcloj2/programming-clojure): read chap. 6 ‹Protocols and Datatypes› and chap. 8 ‹Multimethods›
 * Study of [clj-time](https://github.com/clj-time/clj-time), [Clojurewerkz Money](https://github.com/clojurewerkz/money), [Joda Time](http://joda-time.sourceforge.net) and [Joda Money](http://joda-money.sourceforge.net) librairies
 
 ### 31.07.2013 · Neuchâtel, looking for a test framework
