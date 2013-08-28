@@ -13,11 +13,12 @@
 
 * [Leiningen](http://leiningen.org/) Build tool
 * [Codox](https://github.com/weavejester/codox) and [Marginalia](https://github.com/fogus/marginalia) to generate the documentation of a project
-* [Clooj IDE](http://dev.clojure.org/display/doc/getting+started+with+Clooj) with REPL
+* [Drip · Fast JVM startup](https://github.com/pedestal/app-tutorial/wiki)
 * [Light Table](http://www.lighttable.com/)
 
 ## A few resources to build an application
 
+* [Pedestal Tutorial App](https://github.com/pedestal/app-tutorial/wiki) see also ThinkRelevance Podcasts 027 and 037
 * [Compojure + Ring](http://clojure-doc.org/articles/tutorials/basic_web_development.html) Web framework
 * [Korma](http://sqlkorma.com/) a DSL to work with RDBMs 
 * [ClojureScript](https://github.com/clojure/clojurescript/wiki) a subset of Clojure that translates to JavaScript
