@@ -13,7 +13,7 @@
 
 * [Leiningen](http://leiningen.org/) Build tool
 * [Codox](https://github.com/weavejester/codox) and [Marginalia](https://github.com/fogus/marginalia) to generate the documentation of a project
-* [Drip · Fast JVM startup](https://github.com/pedestal/app-tutorial/wiki)
+* [Drip · Fast JVM launching](https://github.com/pedestal/app-tutorial/wiki)
 * [Light Table](http://www.lighttable.com/)
 
 ## A few resources to build an application
@@ -34,6 +34,7 @@
 
 * [Datomic](http://www.datomic.com/)
 * [Storm](http://www.infoq.com/presentations/Storm-Distributed-and-Fault-tolerant-Real-time-Computation)
+* [The Datomic Information Model](http://www.infoq.com/articles/Datomic-Information-Model) Rich Hickey, 01.02.2013
 
 ## Reference books
 
