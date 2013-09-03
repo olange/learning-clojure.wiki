@@ -1,3 +1,8 @@
+### 03.09.2013
+
+* [Narcissistic Design](https://github.com/stuarthalloway/presentations/wiki/Narcissistic-Design) Stuart Halloway «10 easy steps to complex code and job security»
+* [Clojure Simplicity](https://github.com/stuarthalloway/clojure-presentations/downloads) Stuart Halloway, 140 slides, PDF
+
 ### 20.08.2013 · Neuchâtel, studying
 
 * Generating entity unique IDs: [Generating Unique IDs](https://github.com/clojure-cookbook/clojure-cookbook/blob/master/primitive-data/math/uuids/uuids.asciidoc) (Clojure Cookbook), [squuid tradeoffs?](https://groups.google.com/forum/#!topic/datomic/j-mknmVo110) (DAtomic Google Group)
