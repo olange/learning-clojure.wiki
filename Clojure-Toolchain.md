@@ -1,6 +1,6 @@
 ## Test frameworks
 
-* [Midje](https://github.com/marick/Midje)
+* [Midje](https://github.com/marick/Midje) _the one I choosed_
 * [Clojure.test](http://richhickey.github.io/clojure/clojure.test-api.html)
 * [Speclj](http://speclj.com)
 
@@ -12,11 +12,11 @@
 ## Leiningen User Profile
 
 * [Leiningen Midje Plugin](https://github.com/marick/lein-midje) _a plugin to run both Midje and clojure.test tests_
-* [Slamhound](https://github.com/technomancy/slamhound) _rips ``ns`` forms apart and reconstructs them_
-* [Leiningen Pretty Print](https://github.com/technomancy/leiningen/tree/master/lein-pprint) _pretty-print a representation of the project map; useful for debugging a project, especially the effect of various profiles being applied_
-* [Codox plug-in](https://github.com/weavejester/codox)
-* [Marginalia plug-in](https://github.com/fogus/lein-marginalia)
 * [clj-stacktrace](https://github.com/mmcgrana/clj-stacktrace) _to print nice stack traces_
+* [Slamhound](https://github.com/technomancy/slamhound) «rips ``ns`` forms apart and reconstructs them» _does not reconstruct them correctly in every case; check-in before running, analyze the suggestions, merge-in the one that are useful, discard the others_
+* [Leiningen Pretty Print plug-in](https://github.com/technomancy/leiningen/tree/master/lein-pprint) _pretty-print a representation of the project map; useful for debugging a project, especially the effect of various profiles being applied_
+* [Leiningen Codox plug-in](https://github.com/weavejester/codox)
+* [Leiningen Marginalia plug-in](https://github.com/fogus/lein-marginalia)
 
 ## Community
 
