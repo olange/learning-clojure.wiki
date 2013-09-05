@@ -1,5 +1,12 @@
-### 03.09.2013
+### 05.09.2013 · Neuchâtel
 
+* Struggling with the promise of «dynamic languages»: testing small bits of code in the REPL still requires setting up a data context and requiring all namespaces; I'm using various bits of data frozen in EDN
+* Installed [Drip](https://github.com/flatland/drip) for faster JVM startup time; speeds up a bit the `lein do clean, check` and `lein midje` that I run occasionally out of the REPL before committing (as Midje's `(autotest)` can have removed functions still available); maybe Stuart Sierra's [`tools.namespace`](https://github.com/clojure/tools.namespace) and [suggestions](http://thinkrelevance.com/blog/2013/06/04/clojure-workflow-reloaded) might help me
+* Pivoting the Accounting Engine's design: factoring out high level «operational» functions to build and operate on the journal, provided with the accounting context; «data factory» functions provide the data bricks, in the shape asked, independently of any accounting context. Tried to go as far as possible with these simple bricks; but to factor simple transactions with foreign currencies, exchange difference transactions, and opening balances, access to the chart of account (currencies of accounts) and base currency of the accounting was required; these high-level «data factory» functions will now operate in a separate layer, which is provided with the accounting context.
+
+### 03.09.2013 · Neuchâtel
+
+* [My Worldflow Reloaded](http://thinkrelevance.com/blog/2013/06/04/clojure-workflow-reloaded) Stuart Sierra, 04.06.2013 _good read_
 * [Narcissistic Design](https://github.com/stuarthalloway/presentations/wiki/Narcissistic-Design) Stuart Halloway «10 easy steps to complex code and job security»
 * [Clojure Simplicity](https://github.com/stuarthalloway/clojure-presentations/downloads) Stuart Halloway, 140 slides, PDF
 
