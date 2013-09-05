@@ -55,3 +55,6 @@
 * [Logs as Data](http://www.youtube.com/watch?v=rpmc-wHFUBs) _Mark McGranaghan, vidéo, 24 min._
 * [Clojure/core.typed](https://github.com/clojure/core.typed) _an optional type system for Clojure_
 * [james-henderson/nomad](https://github.com/james-henderson/nomad) _A Clojure library designed to allow Clojure configuration to travel between hosts_
+* [Criterium](https://github.com/hugoduncan/criterium) _benchmarking expression evaluation in Clojure_
+* [Logstash](http://logstash.net) _collect logs in an ElasticSearch engine and search them_
+* [Elastisch](http://clojureelasticsearch.info) _Clojure client for ElasticSearch_
