@@ -13,7 +13,7 @@
 
 * [Leiningen](http://leiningen.org/) Build tool
 * [Codox](https://github.com/weavejester/codox) and [Marginalia](https://github.com/fogus/marginalia) to generate the documentation of a project
-* [Drip · Fast JVM launching](https://github.com/pedestal/app-tutorial/wiki)
+* [Drip · Fast JVM launching](https://github.com/flatland/drip)
 * [Light Table](http://www.lighttable.com/)
 
 ## A few resources to build an application
