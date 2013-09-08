@@ -1,6 +1,6 @@
 ### 08.09.2013 · Genève
 
-* Watched [Clojure 1.2 Protocols](https://vimeo.com/11236603) _Stuart Halloway, 25.04.2012_
+* Watched [Clojure 1.2 Protocols](https://vimeo.com/11236603) Stuart Halloway, 25.04.2012 (video, 27 min.)
 
 ### 05.09.2013 · Neuchâtel
 
