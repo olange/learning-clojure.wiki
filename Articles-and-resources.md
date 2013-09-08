@@ -8,6 +8,7 @@
 * [Learn Clojure](http://learn-clojure.com/clojure_videos.html) Curated collection of videos, books, tutorials and community resources
 * [19-parts free Clojure programming course](https://www.udemy.com/draft/27593/)
 * [Clojure Style Guide](https://github.com/bbatsov/clojure-style-guide)
+* [Relevance's Labrepl](https://github.com/relevance/labrepl) « _an environment for exploring the Clojure language, that includes: a web application that presents a set of lab exercises with step-by-step instructions; an interactive repl for working with the lab exercises; solutions with passing tests; up-to-date versions of Clojure, contrib, incanter, compojure and a bunch of other libraries to explore_ »
 
 ## Minimal toolset
 
