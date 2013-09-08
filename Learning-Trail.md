@@ -1,3 +1,7 @@
+### 08.09.2013 · Genève
+
+* Watched [Clojure 1.2 Protocols](https://vimeo.com/11236603) _Stuart Halloway, 25.04.2012_
+
 ### 05.09.2013 · Neuchâtel
 
 * Struggling with the promise of «dynamic languages»: testing small bits of code in the REPL still requires setting up a data context and requiring all namespaces; I'm using various bits of data frozen in [EDN](https://github.com/edn-format/edn)
