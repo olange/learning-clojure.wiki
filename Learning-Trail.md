@@ -1,3 +1,7 @@
+### 21-23.10.2013 · Lambda Next Clojure Training, Geneva
+
+* [Clojure Training](http://lambdanext.eu) with Christophe Grand and Edmund Jackson
+
 ### 08.09.2013 · Genève
 
 * Watched [Clojure 1.2 Protocols](https://vimeo.com/11236603) Stuart Halloway, 25.04.2012 (video, 27 min.)
