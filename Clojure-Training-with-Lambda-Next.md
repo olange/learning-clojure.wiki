@@ -100,5 +100,6 @@ High-order functions always call seq on the collection in the arguments.
 * (->> \[1 2 3 4 5] (map inc) (filter even?) (into #{})) => #{2 4 6}
 * doto
 * comp _dot-free style_
+* keep
 
 Pipeline game (photo). Remember that longer pipelines put pressure on the memory (GC); reducers come to the help.
