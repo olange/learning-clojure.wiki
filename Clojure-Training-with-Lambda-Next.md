@@ -97,4 +97,6 @@ High-order functions always call seq on the collection in the arguments.
 
 * (->> \[1 2 3 4 5 6 7 8] (map inc) (filter even?) (partition 2)) => ((2 4) (6 8)) _double stitch, thread last, works with sequences, allows to chain_
 * (-> \[1 2 3] (conj 10) (conj 20)) => [1 2 3 10 20] _thread first, works with collections, allows to apply multiple transformations to a structure_
-*  (->> \[1 2 3 4 5] (map inc) (filter even?) (into #{})) => #{2 4 6} _readable, but remember that longer pipelines put pressure on the memory (GC); reducers come to the help_
+*  (->> \[1 2 3 4 5] (map inc) (filter even?) (into #{})) => #{2 4 6}
+
+Pipeline game (photo). Remember that longer pipelines put pressure on the memory (GC); reducers come to the help.
