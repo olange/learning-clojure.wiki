@@ -104,3 +104,5 @@ High-order functions always call seq on the collection in the arguments.
 * keep
 
 Pipeline game (photo). Remember that longer pipelines put pressure on the memory (GC); reducers come to the help.
+
+Tron Bots hacking, starting from [Tron Geneva 2013](https://github.com/cgrand/tron-geneva2013).
