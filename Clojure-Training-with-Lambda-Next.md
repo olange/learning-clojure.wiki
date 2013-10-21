@@ -98,7 +98,8 @@ High-order functions always call seq on the collection in the arguments.
 * (->> \[1 2 3 4 5 6 7 8] (map inc) (filter even?) (partition 2)) => ((2 4) (6 8)) _double stitch, thread last, works with sequences, allows to chain_
 * (-> \[1 2 3] (conj 10) (conj 20)) => [1 2 3 10 20] _thread first, works with collections, allows to apply multiple transformations to a structure_
 * (->> \[1 2 3 4 5] (map inc) (filter even?) (into #{})) => #{2 4 6}
-* doto
+* some-> 
+* (doto (new java.util.HashMap) (.put "a" 1) (.put "b" 2))
 * comp _dot-free style_
 * keep
 
