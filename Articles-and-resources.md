@@ -43,6 +43,7 @@
 * [Programming Clojure](http://pragprog.com/book/shcloj2/programming-clojure) _Stuart Halloway_, Pragmatic Programmers -- up to Clojure 1.3 only
 * [Clojure Cookbook](http://www.gettingclojure.com/cookbook:clojure-cookbook) online community resource
 * [The Joy of Clojure](http://www.joyofclojure.com/) _Fogus, Chouser_, Manning
+* [LISP in small pieces](http://en.wikipedia.org/wiki/Lisp_in_Small_Pieces) first edition / [Principes d'implémentation de Scheme et LISP](http://paracamplus.com/?CGIRunMode=book&urn=Cours/LiSP/4) second edition, in french only!
 
 ## Exploration paths
 
