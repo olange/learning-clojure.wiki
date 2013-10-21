@@ -36,3 +36,21 @@ Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe an
 * sorted-set-by / compare _compare calls the default comparator for the underlying datatype_
 * (sorted-set-by (fn [x y] (- (compare x y))) [2013 10 5] [2012 01 01] [2010 12 05])
 * subvec _cheap creation, view on the original vector, but changing it requires copying_ 
+
+## Functions and branching
+
+* fn/defn/#()
+* apply
+* (-> "(+ %1 %2)" read-string eval)
+* (boolean (Boolean. false)) _beware the ill-behaved `Boolean.` Java constructor)_
+* if :then :else _the only true branching form available in Clojure, all others are macros built on top of it_
+* when _comes with an implicit do; prefered to if without else_
+* (and _test expr_ _return expr_) _`and` returns the last expression if it evaluates to true, but this is uneasy to grasp_
+* (cond _test expr_ _result_ :else :default)
+* (macroexpand-1 '(and a b))
+
+## Lexical scoping
+
+* let
+* (let [a 42] (let [a 430] a)) _nested scope; the nearest one wins_
+* (let [b 42] (fn [a] (*b a))) _the compiler captures the links to the function's environment variable an expression is refering to; Clojure does *flat closure*; have a look at [LISP in small pieces](http://en.wikipedia.org/wiki/Lisp_in_Small_Pieces) / [Principes d'implémentation de Scheme et LISP](http://paracamplus.com/?CGIRunMode=book&urn=Cours/LiSP/4) is the second edition_
