@@ -1,5 +1,7 @@
 [Learning Trail](wiki/Learning-Trail) _Sessions d'étude et points examinés_
 
+[Clojure Training](wiki/Clojure-Training-with-Lambda-Next) _Workshop Clojure à Genève avec Christophe Grand et Edmund Jackson_
+
 [Articles, tutorials, resources](wiki/Articles-and-resources) _Stock de lectures: articles, tutoriels, vidéos et livres_
 
 [Clojure Toolchain](wiki/Clojure-Toolchain) _Outils de l'environnement de développement_
