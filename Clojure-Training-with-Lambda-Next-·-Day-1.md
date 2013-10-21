@@ -1,8 +1,6 @@
 21-23.10.2013 in Geneva, with Christophe Grand and Edmund Jackson.
 
-Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe and Edmund discussing the results. Christophe typing in Eclipse, evaluating expressions, discussing the results.
-
-# Day 1
+Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe and Edmund discussing the results. Christophe typing in Eclipse and Counterclockwise, evaluating expressions, further discussing the results.
 
 ## Datastructures
 
@@ -99,7 +97,7 @@ High-order functions always call seq on the collection in the arguments.
 * (-> \[1 2 3] (conj 10) (conj 20)) => [1 2 3 10 20] _thread first, works with collections, allows to apply multiple transformations to a structure_
 * (->> \[1 2 3 4 5] (map inc) (filter even?) (into #{})) => #{2 4 6}
 * some-> 
-* (doto (new java.util.HashMap) (.put "a" 1) (.put "b" 2))
+* (doto (new java.util.HashMap) (.put "a" 1) (.put "b" 2)) _returns the first expression, while still evaluating all others; along the way, (doto expr (prn expr)) might be used to debug_
 * comp _dot-free style_
 * keep
 
