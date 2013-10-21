@@ -61,7 +61,7 @@ Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe an
 
 * loop: don't use it
 
-## Sequences, map and reduce
+## Sequences
 
 * (seq [1 2 3 4]) _sequential view on the collection_
 * (seq [] / {} / "") _seq of an empty collection returns nil_
@@ -73,4 +73,27 @@ Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe an
 * (let \[\[\[a b] [c d]] \[\[0 1] [2 3]]] [a b c d]) => [0 1 2 3]
 * (let [{:keys [fname lname mname] :as m :or {mname "-"}} {:fname "Edmund" :lname "Jackson" }] [fname lname mname]) => ["Edmund" "Jackson" "-"]
 * (let [{:strs [fname lname mname]} {"fname" "Edmund" "lname" "Jackson"}] [fname lname mname]) => ["Edmund" "Jackson" nil]
-* (let [{f "fname" l "lname"} {"fname" "Edmund" "lname" "Jackson"}] [f l]) => ["Edmund" "Jackson"]
+* (let [{f "fname" l "lname"} {"fname" "Edmund" "lname" "Jackson"}] [f l]) => ["Edmund" "Jackson"] _associative_
+
+## Map, reduce and other _high-order functions_
+
+High-order functions always call seq on the collection in the arguments.
+
+* (map (fnil dec 0) [1 2 nil]) => [0 1 -1]
+* (reduce conj [] #{1 2 3}) => [1 2 3]
+* (into {} \[\[:a 1] [:b 2]]) => {:a 1, :b 2}
+* (filter even? [10 11 12 13 14]) => (10 12 14)
+* (remove even? [10 11 12 13 14]) => (11 13)
+* (interleave [1 2 3] [:a :b :c]) => (1 :a 2 :b 3 :c)
+* (group-by even? [10 11 12 13 14]) => {true [10 12 14], false [11 13]}
+* (partition-by #(quot % 2) => ((10 11) (12 13) (14))
+* (map #(repeat (rand-int 10) %) (range 10))
+* (mapcat #(repeat (rand-int 10) %) (range 10)) _flattens the previous expression; mapcat is the only high-order function that might return a bigger structure as the input_
+* (split-with odd? [1 1 1 2 3 3 3]) => [(1 1 1) (2 3 3 3)]
+* (for [x [1 2 3] y (range x) :let [z (+ x y)]] [x y z]) => ([1 0 1] [2 0 2] [2 1 3] [3 0 3] [3 1 4] [3 2 5])
+* (for [x [1 2 3] y (range x) :let [z (+ x y)] :when (even? z)] [x y z]) => ([2 0 2] [3 1 4])
+
+## Chaining high-order functions
+
+* (->> [1 2 3 4 5 6 7 8] (map inc) (filter even?) (partition 2)) => ((2 4) (6 8)) _double stitch, thread last, works with sequences, allows to chain_
+* (-> [1 2 3] (conj 10) (conj 20)) => [1 2 3 10 20] _thread first, works with collections, allows to apply multiple transformations to a structure_
