@@ -1,6 +1,8 @@
-21-23.10.2013 in Geneva, with Christophe Grand and Edmund Jackson. Live-REPL: Edmund typing in Emacs, evaluating expressions, Christophe and Edmund discussing the results.
+21-23.10.2013 in Geneva, with Christophe Grand and Edmund Jackson.
 
-# Datastructures
+Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe and Edmund discussing the results.
+
+### Datastructures
 
 * Vectors: IFn, get, nth, assoc  
 * Lists: first, rest, nthrest
