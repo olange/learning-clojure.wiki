@@ -1,6 +1,8 @@
 21-23.10.2013 in Geneva, with Christophe Grand and Edmund Jackson.
 
-Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe and Edmund discussing the results.
+Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe and Edmund discussing the results. Christophe typing in Eclipse, evaluating expressions, discussing the results.
+
+# Day 1
 
 ## Datastructures
 
@@ -54,3 +56,21 @@ Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe an
 * let
 * (let [a 42] (let [a 430] a)) _nested scope; the nearest one wins_
 * (let [b 42] (fn [a] (*b a))) _the compiler captures the links to the function's environment variable an expression is refering to; Clojure does *flat closure*; have a look at [LISP in small pieces](http://en.wikipedia.org/wiki/Lisp_in_Small_Pieces) / [Principes d'implémentation de Scheme et LISP](http://paracamplus.com/?CGIRunMode=book&urn=Cours/LiSP/4) is the second edition_
+
+## Statements do / loop
+
+* loop: don't use it
+
+## Sequences, map and reduce
+
+* (seq [1 2 3 4]) _sequential view on the collection_
+* (seq [] / {} / "") _seq of an empty collection returns nil_
+* a convention in the language: if the collection comes first, like in `conj`, it is an operation that is specific to and will preserve that datatype; sequences functions, like `cons` or `map`, take the collection last and always return a sequence
+* resultset-seq / iterator-seq _the first one turns a JDBC-resultset into a sequence; the second one any iterator; both fill the gaps between Java and Clojure worlds_
+* empty? _same as (not (seq coll))_
+* (if-let \[\[ x & xs ] (seq [1 2 3])] ...) => _x: 1, xs: (2 3)_
+* destructuring does not need to match the length of the collection: can be shorter than the collection or longer; variable receives nil if no matching value
+* (let \[\[\[a b] [c d]] \[\[0 1] [2 3]]] [a b c d]) => [0 1 2 3]
+* (let [{:keys [fname lname mname] :as m :or {mname "-"}} {:fname "Edmund" :lname "Jackson" }] [fname lname mname]) => ["Edmund" "Jackson" "-"]
+* (let [{:strs [fname lname mname]} {"fname" "Edmund" "lname" "Jackson"}] [fname lname mname]) => ["Edmund" "Jackson" nil]
+* (let [{f "fname" l "lname"} {"fname" "Edmund" "lname" "Jackson"}] [f l]) => ["Edmund" "Jackson"]
