@@ -36,6 +36,7 @@
 * [Datomic](http://www.datomic.com/)
 * [Storm](http://www.infoq.com/presentations/Storm-Distributed-and-Fault-tolerant-Real-time-Computation)
 * [The Datomic Information Model](http://www.infoq.com/articles/Datomic-Information-Model) Rich Hickey, 01.02.2013
+* [Avout IO](http://avout.io) _distributed implementation of Clojure's Multiversion Concurrency Control (MVCC) STM along with distributable, durable, and extendable versions of Clojure's Atom and Ref concurrency primitives; uses ZooKeeper to coordinate the updates_ 
 
 ## Reference books
 
