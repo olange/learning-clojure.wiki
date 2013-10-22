@@ -6,6 +6,10 @@
 
 ## Reference types
 
+The Uniform update model: (updating-fn main-value pure-fn)
+
+### Atoms
+
 ```
 (def a (atom []))
 (= (deref a) @a)
@@ -21,4 +25,31 @@
 (reset! a b) => [1]
 (compare-and-set! a b [101]) => true
 @a => [101]
+```
+
+### Agents
+
+Non-blocking updates. All the actions sent to an agent are guaranteed to be executed in the order they are sent.
+
+```
+(def a (agent []))
+(send a conj 13)
+@a
+```
+
+```
+(def a (agent []))
+(send a sleepy-conj 13 2000)
+(send a conj :awake)
+@a
+```
+
+You spend your days in `spend`, unless the action is doing IO. When the action takes more time, use the `send-off` thread pool.
+
+```
+(def a (agent []))
+(send a sleepy-conj :sleepy 2000)
+(send a conj :awake)
+(send-off a sleepy-conj :long-computation 20000)
+@a
 ```
