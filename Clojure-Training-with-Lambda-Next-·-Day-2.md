@@ -13,6 +13,9 @@ The Uniform update model: (updating-fn main-value pure-fn)
 ```
 (def a (atom []))
 (= (deref a) @a)
+```
+
+```
 (defn sleepy-conj [v x t] (println "v x t:" v x t) (Thread/sleep t) (conj v x))
 (future (swap! a sleepy-conj :sleepy 10000))
 (swap! a conj :awake)
@@ -79,3 +82,41 @@ There are options on agent to define its behavior in front of errors
 * `(def a (agent [] :error-handler #(println "EEP" %&)))` _:error-mode :continue is implicit in this case_
 
 ***
+
+Refs. Come for the STM, stay for the rest. Bring coordination.
+
+The first `dosync` block hereafter would retry the `(transfer a1 a2 20)` if the value of `from-a` or `to-a` would be changed by another thread between the two `alter`.
+
+```
+(def a1 (ref 100))
+(def a2 (ref   0))
+@a1
+@a2
+
+(defn transfer [from-a to-a x]
+  (alter from-a - x)
+  (alter to-a   + x))
+  
+(dosync
+  (transfer a1 a2 20))
+
+(future
+  (dosync
+    (println @a1) / (println (ensure a1))
+    (Thread/sleep 10000)
+    (println @a2) / (println (ensure a2))))
+
+(dosync
+  [@a1 @a2])
+```
+
+Above we have a consistent view at the end of the transaction (`dosync` blocks). To get a consistent view at the beginning of the transaction, define `ref-history-count`.
+
+```
+(ref-history-count a1)
+(dosync
+  [@a1 @a2])
+```
+
+* `(dosync (ref-set a1 120))` _forces a new value in `a1` (acts like `reset!` from atoms)_
+* `(dosync (commute a1 inc))` _where `dosync` blocks would restart all computations if they contain `alter` functions, they would only restart the `commute` function calls if the state of one ref was changed during the execution in the `dosync` block_
