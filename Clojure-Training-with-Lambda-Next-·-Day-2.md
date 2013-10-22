@@ -2,7 +2,7 @@
 
 ## Hands-on
 
-* [Tron Bots Contest](https://github.com/cgrand/tron-geneva2013) continued
+* [Tron Bots Contest](https://github.com/cgrand/tron-geneva2013) continued; the _longest path_ technique won most of the times
 
 ## Reference types
 
@@ -292,3 +292,19 @@ But it has the problem that ...
 ```
 
 One of the problems of multimethods is that although new methods can be added, the dispatching function can't be adjusted without access to the source code.
+
+### Predicate dispatch
+
+Wishful thinking; predicate dispatch is a tempting feature, that no one has done right for now; its a research problem. Would solve a lot of the expressiveness problems of the multimethods.
+
+```
+(defmulti name)
+
+(defmethod name pred?
+  [...]
+  body)
+
+(defmethod set-val [{:tag :input :attrs {:type "radio"}} Boolean]
+  ...
+  )
+```
