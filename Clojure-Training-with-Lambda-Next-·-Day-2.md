@@ -83,7 +83,9 @@ There are options on agent to define its behavior in front of errors
 
 ***
 
-Refs. Come for the STM, stay for the rest. Bring coordination.
+### Refs
+
+Come for the STM, stay for the rest. Coordination.
 
 The first `dosync` block hereafter would retry the `(transfer a1 a2 20)` if the value of `from-a` or `to-a` would be changed by another thread between the two `alter`.
 
@@ -120,3 +122,33 @@ Above we have a consistent view at the end of the transaction (`dosync` blocks).
 
 * `(dosync (ref-set a1 120))` _forces a new value in `a1` (acts like `reset!` from atoms)_
 * `(dosync (commute a1 inc))` _where `dosync` blocks would restart all computations if they contain `alter` functions, they would only restart the `commute` function calls if the state of one ref was changed during the execution in the `dosync` block_
+
+### Validators
+
+```
+(defn ensure-pos [x] (>= x 0))
+(def r1 (ref 100 :validator ensure-pos))
+(def t1 (atom 100 :validator ensure-pos))
+(def a1 (agent 100 :validator ensure-pos))
+```
+
+### Validators
+
+Might come to help for quick debugging; Christophe mentioned he never encountered a use case for them.
+
+```
+(def a (atom []))
+(defn spit [k r o n] (println k r o n))
+(add-watch a :spit-watch spit)
+(swap! a conj :something)
+(reset! a [])
+```
+
+### About exclamation marks
+
+Exclamation marks on function names signal that the function should not be used from inside a transaction.
+
+* `swap!`
+* `reset!`
+* `alter` / `send` / `send-off` / `commute`  _no exclamation mark, because these functions are STM-aware and will only be executed after transaction committed_
+* `(io! ...)` functions like `println` should actually have an exclamation mark; `io!` can be used to guard against I/O or side-effects within transactions -- which shouldn't happen, as transactions might be restarted. 
