@@ -14,3 +14,11 @@
 (swap! a conj :awake)
 @a
 ```
+
+```
+(def a (atom []))
+(def b [1])
+(reset! a b) => [1]
+(compare-and-set! a b [101]) => true
+@a => [101]
+```
