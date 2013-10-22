@@ -6,3 +6,11 @@
 
 ## Reference types
 
+```
+(def a (atom []))
+(= (deref a) @a)
+(defn sleepy-conj [v x t] (println "v x t:" v x t) (Thread/sleep t) (conj v x))
+(future (swap! a sleepy-conj :sleepy 10000))
+(swap! a conj :awake)
+@a
+```
