@@ -68,8 +68,12 @@ Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe an
 * a convention in the language: if the collection comes first, like in `conj`, it is an operation that is specific to and will preserve that datatype; sequences functions, like `cons` or `map`, take the collection last and always return a sequence
 * resultset-seq / iterator-seq _the first one turns a JDBC-resultset into a sequence; the second one any iterator; both fill the gaps between Java and Clojure worlds_
 * empty? _same as (not (seq coll))_
+
+## Sequential and associative destructuring
+
+Destructuring does not need to match the length of the collection: can be shorter than the collection or longer; variable receives nil if no matching value.
+
 * (if-let \[\[ x & xs ] (seq [1 2 3])] ...) => _x: 1, xs: (2 3)_
-* destructuring does not need to match the length of the collection: can be shorter than the collection or longer; variable receives nil if no matching value
 * (let \[\[\[a b] [c d]] \[\[0 1] [2 3]]] [a b c d]) => [0 1 2 3]
 * (let [{:keys [fname lname mname] :as m :or {mname "-"}} {:fname "Edmund" :lname "Jackson" }] [fname lname mname]) => ["Edmund" "Jackson" "-"]
 * (let [{:strs [fname lname mname]} {"fname" "Edmund" "lname" "Jackson"}] [fname lname mname]) => ["Edmund" "Jackson" nil]
