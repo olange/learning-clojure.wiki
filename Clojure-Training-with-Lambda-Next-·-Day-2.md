@@ -195,14 +195,100 @@ But it has the problem that ...
     ()))
 ```
 
-(didn't get it, couldn't follow what was happening in the REPL)
+(didn't get it, couldn't follow what was happening in the REPL; Edmund is moving around at blazing speed! I'm amazed)
 
 ```
 (defn mymemoize [f]
   (let [cache (atom {})]  ;; the cache will be part of lexical scope of the anonymous function hereafter
-  	(prn cache)
+  	(prone cache)
   	(fn [& xs]
   	  (if-let [[k v] (find @cache xs)] ;; we use find rather than get because the value in the cache might be nil or false, whereas find would return a map entry ([<key> nil])
   	  	v
   	  	@(get (swap! cache assoc xs (delay (apply f xs))) xs))))
 ```
+
+## Polymorphism
+
+### Multimethods
+
+```
+
+(def set-val nil) ;; a trick to allow redefining the multi-method dispatch function
+
+(defn html-dispatch
+  [{ tag :tag {type :type :as attrs} :attrs :as element}
+   value-inside]
+  (cond
+  	(and (= tag :input)
+  		 (= type :text))
+  	  :text-element
+
+  	(and (= tag :input)
+  		 (= type :radio))
+  	  (if-not (string? value-inside)
+  	  	:boolean-radio
+  	  	:string-radio)
+
+    :else :default))
+
+(defmulti set-val
+  "Will change the representation of an HTML element"
+  #'html-dispatch)   ;; another trick to allow changing the dispatching function
+
+;; An element is a map { :tag ..., :attrs ..., :content [...] }
+(defmethod set-val
+  :default
+  [element value-inside]
+  (assoc element :content [value-inside]))
+
+(defmethod set-val
+  :text-element
+  [element value-inside]
+  (assoc-in element [:attrs :val] value-inside))
+
+(defmethod set-val
+  :boolean-radio
+  [element value-inside]
+  (if value-inside
+	(assoc-in  element [:attrs :checked] "checked")
+	(update-in element [:attrs] dissoc :checked)))
+
+(defmethod set-val
+  :string-radio
+  [element value-inside]
+  (if (= value-inside (get-in element [:attrs :name]))
+	(update-in element [:attrs] dissoc :checked)
+	(assoc-in  element [:attrs :name] value-inside)))
+
+(set-val {
+	:tag     :p
+	:attrs   {}
+	:content [] }
+	"Something")
+
+(set-val {
+	:tag     :input
+	:attrs   { :type :text }
+	:content [] }
+	"Nothing")
+
+(set-val {
+	:tag     :input
+	:attrs   { :type :radio }
+	:content [] }
+	true)
+
+(set-val {
+	:tag     :input
+	:attrs   { :type :radio :checked "checked"}
+	:content [] }
+	false)
+
+(set-val {
+	:tag     :input
+	:attrs    { :type :radio :name "Christophe" }
+	:content [] }
+	"Wizard")
+```
+
+One of the problems of multimethods is that although new methods can be added, the dispatching function can't be adjusted without access to the source code.
