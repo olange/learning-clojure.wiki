@@ -152,3 +152,36 @@ Exclamation marks on function names signal that the function should not be used 
 * `reset!`
 * `alter` / `send` / `send-off` / `commute`  _no exclamation mark, because these functions are STM-aware and will only be executed after transaction committed_
 * `(io! ...)` functions like `println` should actually have an exclamation mark; `io!` can be used to guard against I/O or side-effects within transactions -- which shouldn't happen, as transactions might be restarted. 
+
+### Future, delay, promie
+
+```
+(def f (future (println "") :hello-from-future)
+@f
+(deref f 1000 [])
+```
+
+```
+(def d (delay (println "I'm running now") :hello-from-delay))
+@d
+```
+
+```
+(def p (promise))
+(future (println (deref p 5000 :timeout)))
+(deliver p "Finally !!")
+```
+
+### Memoize
+
+```
+(defn mymemoize [f]
+  (let [cache (atom {})]  ;; the cache will be part of lexical scope of the anonymous function hereafter
+  	(prn cache)
+  	(fn [& xs]
+  	  (if-let [[k v] (find @cache xs)] ;; we use find rather than get because the value in the cache might be nil or false, whereas find would return a map entry ([<key> nil])
+  	  	v
+  	  	(let [new-val (apply f xs)]
+  	  	  (swap! cache assoc xs new-val)
+  	  	  new-val)))))
+```
