@@ -1,5 +1,7 @@
 21-23.10.2013 in Geneva, with Christophe Grand and Edmund Jackson.
 
+Day 1 / [Day 2](Clojure-Training-with-Lambda-Next-·-Day-2) / [Day 3](Clojure-Training-with-Lambda-Next-·-Day-3)
+
 Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe and Edmund discussing the results. Christophe typing in Eclipse and Counterclockwise, evaluating expressions, further discussing the results.
 
 ## Datastructures
