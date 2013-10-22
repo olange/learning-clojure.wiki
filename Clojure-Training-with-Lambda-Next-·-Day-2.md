@@ -29,13 +29,15 @@ The Uniform update model: (updating-fn main-value pure-fn)
 
 ### Agents
 
-Non-blocking updates. All the actions sent to an agent are guaranteed to be executed in the order they are sent.
+Non-blocking updates. 
 
 ```
 (def a (agent []))
 (send a conj 13)
 @a
 ```
+
+All the actions sent to an agent are guaranteed to be executed in the order they are sent.
 
 ```
 (def a (agent []))
@@ -53,3 +55,27 @@ You spend your days in `spend`, unless the action is doing IO. When the action t
 (send-off a sleepy-conj :long-computation 20000)
 @a
 ```
+
+* `*agent*` _this is bound to «me» in an agent_
+* `await` / `await-for`
+* `shutdown-agents`
+
+Exception handling
+
+```
+(def a (agent []))
+(send a inc)
+@a => []
+(send a conj :awake) => returns the exception of previous erroneous action
+@a => []
+(agent-errors a)
+(restart-agent a [])
+@a => []
+```
+
+There are options on agent to define its behavior in front of errors
+
+* `(def a (agent [] :error-mode :continue)))`
+* `(def a (agent [] :error-handler #(println "EEP" %&)))` _:error-mode :continue is implicit in this case_
+
+***
