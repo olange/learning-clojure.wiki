@@ -75,6 +75,8 @@ Live-REPL session: Edmund typing in Emacs, evaluating expressions, Christophe an
 * (let [{:strs [fname lname mname]} {"fname" "Edmund" "lname" "Jackson"}] [fname lname mname]) => ["Edmund" "Jackson" nil]
 * (let [{f "fname" l "lname"} {"fname" "Edmund" "lname" "Jackson"}] [f l]) => ["Edmund" "Jackson"] _associative_
 
+***
+
 ## Map, reduce and other _high-order functions_
 
 High-order functions always call seq on the collection in the arguments.
