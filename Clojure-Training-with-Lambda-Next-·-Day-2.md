@@ -2,7 +2,7 @@
 
 ## Hands-on
 
-* Tron Bots contest continued
+* [Tron Bots Contest](https://github.com/cgrand/tron-geneva2013) continued
 
 ## Reference types
 
