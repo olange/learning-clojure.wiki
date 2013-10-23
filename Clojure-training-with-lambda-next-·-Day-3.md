@@ -42,4 +42,39 @@ Protocols should extend classes only, not other interfaces. If a class extends m
   ...)
 ```
 
+## Records
 
+```
+(defrecord Coffee
+	[bean with-milk? temperature])
+
+(def latte
+	(->Coffee :arabica true 80))
+
+latte
+(:bean latte)
+(assoc latte :temperature 100)
+(update-in latte [:temperature] #(* 2 %))
+(assoc latte :froth false)
+(dissoc latte :temperature)
+
+(Coffee. :arabica true 80)
+(->Coffee :arabica true 50)
+(map->Coffee {:bean :arabica :with-milk? true :temperature 50})
+```
+
+Use the `->Coffee` constructor rather than `Coffee.`, as the first one will be updated when the definition of the record changes; the second one will remain linked to the previous definition in case of a change.
+
+As records are regular classes, you can extend them:
+
+```
+(extend-type Coffee
+    Drinkable  ;; the protocol we are extending
+  (drink
+    ([x] :this-is-too-cold)
+    ([x how-fast] :better-drink-it-fast))
+  (refill [x] :you-ve-had-enough-coffee))
+
+(drink latte)
+(refill latte)
+```
