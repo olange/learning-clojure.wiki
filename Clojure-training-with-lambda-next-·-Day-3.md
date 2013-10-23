@@ -505,4 +505,29 @@ A «functional collection» is a function of two arguments: a function and an in
 (defn fcoll [coll]
   (fn [f init]
     (reduce f init coll)))
+
+(defn fmapcat [mf coll]
+  (reducer
+    (fn [f]
+      (fn [acc x]
+        (freduce f acc (mf x))))
+    coll))
+```
+
+Folding: uses an associative merging function and another one to perform computation
+
+```
+(def v (vec (take 1e7 (cycle [0 1 2 3 4 5 6]))))
+
+(require '[clojure.reducers :as r])
+
+(dotimes [_ 5]
+  (time (reduce conj #{} v)))
+
+(dotimes [_ 5]
+  (time (r/fold 5000
+    (fn
+      ([] (#{}))
+      ([a b] (into a b)))
+    conj v)
 ```
