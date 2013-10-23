@@ -562,11 +562,22 @@ Basic Game of life implementation, using sequences and idiomatic Clojure
 (dotimes [_ 5]
   (time (nth (iterate step world) 1000)))
 => "Elapsed time: 6783.69 msecs"
+"Elapsed time: 6153.174 msecs"
+"Elapsed time: 5994.15 msecs"
+"Elapsed time: 6011.968 msecs"
+"Elapsed time: 5904.513 msecs"
 ```
 
-A trick to debug and peek within the core of an expression `(doto (expr) prn)`:
+By the way, a trick to debug and peek within the core of an expression is to use `(doto (... expr ...) prn)`:
 
 ```
 (doto (frequencies (mapcat neighbours cells))
       prn)
 ```
+
+Now Christophe is profiling with _Java VisualVM_, connected to the JVM that Eclipse CCW started (hint: rather don't try to use the profiler from the Eclipse Foundation, one never gets anything out of it). Run this on command line:
+
+```
+~ $ jvisualvm
+```
+
