@@ -42,6 +42,17 @@ Protocols should extend classes only, not other interfaces. If a class extends m
   ...)
 ```
 
+Other stuff:
+
+```
+(extend-protocol Drinkable
+  clojure.lang.APersistentMap
+  (refill [x] (assoc x :refilled true))
+
+  Object
+  (refill [x] :default-behaviour))
+```
+
 ## Records
 
 ```
@@ -77,4 +88,28 @@ As records are regular classes, you can extend them:
 
 (drink latte)
 (refill latte)
+```
+
+### Inline extensions
+
+You can also inline protocols being extended when defining a record; it is then going to be baked into the definition:
+
+```
+(defrecord Tea [leaf temperature with-milk?]
+  Drinkable
+  (drink [x] "tasteful leaves")
+  (drink [x y] "drink it slowly")
+  (refill [x] "tea is better refilled")
+
+  clojure.lang.IFn   ;; allows to call the record
+  (invoke [x y] (get x y))) ;; variadic argument list not allowed in protocol extension
+
+(def morning-tea (->Tea :oolong 60 :never))
+
+(morning-tea :leaf)
+
+(refill morning-tea)
+
+(use 'clojure.pprint)
+(pprint (ancestors morning-tea))
 ```
