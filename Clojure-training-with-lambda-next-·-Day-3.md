@@ -144,3 +144,21 @@ Earmuffs around a variable name is a syntax convention to signal that it is dyna
 
 ### Dynamic scope vs Lexical scope
 
+```
+(def f (fn [] *i-wanna-be-dynamic*))
+
+(f) => error *i-wanna-be-dynamic* not bound
+
+(binding [*i-wanna-be-dynamic* 42]
+  (f)) => 42
+```
+
+Kind of evil; beware possible misconceptions:
+
+```
+(def f (binding [*i-wanna-be-dynamic* 3]
+  (fn [] *i-wanna-be-dynamic*)))
+
+(binding [*i-wanna-be-dynamic* 42]
+  (f)) => 42 not 3
+```
