@@ -30,6 +30,7 @@
 * [Clojure Libs and Namespaces](http://blog.8thlight.com/colin-jones/2010/12/05/clojure-libs-and-namespaces-require-use-import-and-ns.html) (require, use, import, and ns)
 * [Notes on Clojure Sequence Implementations](http://bpeirce.me/clojure-sequence-implementations.html)
 * [Clojure: Destructuring](http://blog.jayfields.com/2010/07/clojure-destructuring.html)
+* [The Traditional RDBMS Wisdom is All Wrong](http://blog.jooq.org/2013/08/24/mit-prof-michael-stonebraker-the-traditional-rdbms-wisdom-is-all-wrong/) _MIT Prof. Michael Stonebraker_
 
 ## The exciting enterprise technologies
 
