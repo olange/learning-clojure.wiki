@@ -581,7 +581,7 @@ Now Christophe is profiling with _Java VisualVM_, connected to the JVM that Ecli
 ~ $ jvisualvm
 ```
 
-Within the Profiler settings, check _Record allocation stack traces_. Start profiling memory usage, run the program, take a snapshot. Looking at the memory usage, one can see that LazySeqs take quite a lot of memory. 
+Within the Profiler's Memory settings, check _Record allocation stack traces_. Start profiling memory usage, run the program, take a snapshot. Looking at the memory usage, one can see that LazySeqs take quite a lot of memory. 
 
 ```
 (defrecord Cell [x y])
