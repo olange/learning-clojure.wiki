@@ -531,3 +531,42 @@ Folding: uses an associative merging function and another one to perform computa
       ([a b] (into a b)))
     conj v)
 ```
+
+## Profiling
+
+Basic Game of life implementation, using sequences and idiomatic Clojure
+
+```
+(defn neighbours [[x y]]
+  (for [dx [-1 0 1]
+        dy (if (zero? dx)
+              [-1 1]
+              [-1 0 1])]
+    [(+ x dx) (+ y dy)]))
+
+(defn step [cells]
+  (set
+    (for [[cell n] (frequencies (mapcat neighbours cells))
+      :when (or (= n 3) (and (= n 2) (cells cell)))]
+      cell)))
+
+(def blinker #{ [1 0] [0 0] [-1 0]})
+
+(step blinker)
+(= (step (step blinker)) blinker)
+
+(def world
+  (set (take 500
+    (repeatedly (fn [] [(rand-int 50) (rand-int 50)])))))
+
+(dotimes [_ 5]
+  (time (nth (iterate step world) 1000)))
+=> "Elapsed time: 6783.69 msecs"
+```
+
+A trick to debug and peek within the core of an expression `(doto (expr) prn)`:
+
+```
+(doto (frequencies (mapcat neighbours cells))
+      prn)
+```
