@@ -334,3 +334,48 @@ As a function's arguments are evaluated at call time in Clojure, there is no way
         `(let [or# ~x]
            (if or# or# (or ~@next)))))
 ```
+
+### About templating, code substitution and unsplicing
+
+Without ~, the template inserts the argument symbol as is:
+
+```
+(defmacro small-macro [x]
+  `(prn x))
+
+(small-macro 3) => Compiler exception  No such var: user/x
+
+(macroexpand-1 '(small-macro 3))
+=> (clojure.core/prn user/x)
+```
+
+Use the tilda ~ to substitute the actual argument value:
+
+```
+(defmacro small-macro [x]
+  `(prn ~x))
+
+(small-macro 3) => 3
+```
+
+Substituting a code block with ~ brings in a sequence:
+
+```
+(defmacro small-macro [& xs]
+  `(do ~xs))
+
+(small-macro (prn "hello") (prn "bye"))
+
+(macroexpand-1 '(small-macro (prn "hello") (prn "bye")))
+=> (do ((prn "hello") (prn "bye")))
+```
+
+Unsplice the code block with ~@ and it'll be fine:
+
+```
+(defmacro small-macro [& xs]
+  `(do ~@xs))
+
+(macroexpand-1 '(small-macro (prn "hello") (prn "bye")))
+=> (do (prn "hello") (prn "bye"))
+```
