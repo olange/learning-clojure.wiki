@@ -387,5 +387,15 @@ It is considered bad practice to define names from within a macro; new symbol na
   `(major (not ~a) ~b))
 
 (defmacro major [a b]
-  `(or (not ~a) ~b))
+  `(let [inta# ~a]
+     (if inta# inta# ~a)))
+
+(=> (do (prn "hello")
+        false)
+    (do (prn "hello again")
+        false))
 ```
+
+### Anaphoric macros
+
+`(if-it (+2 2) (prn it "is true) :false)` _didn't follow; was playing with the previous stuff in the REPL_
