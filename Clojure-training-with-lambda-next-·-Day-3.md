@@ -400,15 +400,19 @@ It is considered bad practice to define names from within a macro; new symbol na
 
 `(if-it (+2 2) (prn it "is true) :false)` _didn't follow; was playing with the previous stuff in the REPL_
 
+***
+
+## Lunch
+
 About the macro stuff: « People come for macros in Clojure and stay for immutability. » and «I'm mostly using the basic stuff of Clojure, and come to macros or protocols for edgy things. » says Edmund.
+
+About performance and profiling: « Get memory usage under control first, then go for CPU performance. Reducers and transients!/persistent! are your friends for efficient memory usage » says Christophe.
 
 ***
 
-## Profiling
-
-About performance profiling: « Get memory usage under control first, then go for CPU performance. Reducers and transients!/persistent! are your friends for efficient memory usage » says Christophe.
-
 ## Reducers
+
+In the beginning there were sequences...
 
 ```
 (->> [1 2 3 4]
