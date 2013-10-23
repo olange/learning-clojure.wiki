@@ -609,7 +609,7 @@ We can do something about it by using records instead:
 
 (dotimes [_ 5]
   (time (nth (iterate step world) 1000)))
-``` 
+```
 
 Now we see memory usage has dropped significantly.
 
