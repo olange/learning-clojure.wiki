@@ -169,3 +169,95 @@ Listing current bindings:
 (pprint (take 10 (get-thread-bindings)))
 (pprint (take 10 (ns-publics *ns*)))
 ```
+
+## Types
+
+```
+(deftype Biscuit
+  [age jamminess oatiness]
+ ) ;; defines an object with nothing more
+
+(def biscuit1 (Biscuit. 0.3 false true))
+
+(:oatiness biscuit1) ;; nil!
+(.oatiness biscuit1) ;; alright, field access works
+```
+
+The feature that separates `deftype` from `defrecord` is that type fields can be made mutable.
+
+```
+(defprotocol Age
+  (get-older [x]))
+
+(deftype Biscuit
+  [^:volatile-mutable age jamminess oatiness]
+  Age
+  (get-older [x] (set! age (inc age))))  ;; setting the Java object instance field 'age'
+
+(def biscuit2 (Biscuit. 1.0 false true))
+
+(get-older biscuit2) => 2.0
+```
+
+You actually have to handle locking:
+
+```
+(deftype Biscuit
+  [^:volatile-mutable age jamminess oatiness]
+  Age
+  (get-older [x]
+    (locking x
+      (set! age (inc age)))))
+```
+
+### Reimplementing delay using deftype
+
+Indicating whether its evaluated by having a fn or not. Unsynchronized mutable: 
+
+```
+(deftype Delay
+  [^:unsynchronized-mutable f
+  ^:unsynchronized-mutable result]
+
+  clojure.lang.IDeref ;; this is Clojure's inbuilt
+  (deref [d]
+    (locking d
+      (when f
+        (set! result (f))
+        (set! f nil))
+      result)))
+
+(defn slow-drink []
+  (prn "About to take a drink")
+  (Thread/sleep 1000)
+  (prn "Drink consumed"))
+
+(def delayed-slow-drink
+  (Delay. slow-drink nil))
+
+@delayed-slow-drink
+```
+
+Even better
+
+```
+(deftype Delay
+  [^:unsynchronized-mutable f
+  ^:unsynchronized-mutable result]
+
+  clojure.lang.IDeref
+  (deref [d]
+    (when f
+      (locking d
+        (when f  ;; recheck in case it changed
+          (set! result (f))
+          (set! f nil))
+    result))))
+```
+
+## Macro
+
+To avoid the boilerplate in `(Delay. slow-drink nil)`, one can define a macro.
+
+```
+```
