@@ -162,3 +162,10 @@ Kind of evil; beware possible misconceptions:
 (binding [*i-wanna-be-dynamic* 42]
   (f)) => 42 not 3
 ```
+
+Listing current bindings:
+
+```
+(pprint (take 10 (get-thread-bindings)))
+(pprint (take 10 (ns-publics *ns*)))
+```
