@@ -519,7 +519,7 @@ Folding: uses an associative merging function and another one to perform computa
 ```
 (def v (vec (take 1e7 (cycle [0 1 2 3 4 5 6]))))
 
-(require '[clojure.reducers :as r])
+(require '[clojure.core.reducers :as r])
 
 (dotimes [_ 5]
   (time (reduce conj #{} v)))
