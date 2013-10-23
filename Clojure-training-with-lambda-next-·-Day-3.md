@@ -615,7 +615,7 @@ Now we see memory usage has dropped significantly.
 
 The next thing using memory is the record equality comparison and hash code calculation. Christophe goes on using `deftype` and reimplementing equality comparison with Java interop.
 
-### About the JVM settings
+### Beware the JVM settings when profiling
 
 The JVM started from Eclipse CCW has correct settings to do such profiling.
 
