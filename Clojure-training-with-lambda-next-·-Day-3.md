@@ -620,7 +620,7 @@ Fun: the first 128 long are allocated at startup, cached and always reused by th
 ```
 (count (take-while true? (map identical? (range) (range))))
 => 128
-``` 
+```
 
 ### Beware the JVM settings when profiling
 
@@ -631,3 +631,7 @@ Beware when profiling the JVM from Leiningen REPL: it gives less meaningful resu
 ### In general
 
 Try to optimize locally first, using reducers, before changing your code to get more performance.
+
+Get memory usage under control first, then go for CPU performance. Memory usage pressures the GC, which will use CPU.
+
+Reducers and transients!/persistent! are your friends for efficient memory usage. Sequences build up a lot of intermediary values, which are using memory. Reducers avoid that.
