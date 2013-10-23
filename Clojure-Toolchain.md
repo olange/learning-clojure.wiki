@@ -1,3 +1,9 @@
+## Editing
+
+* SublimeText with [SublimeREPL](http://sublimerepl.readthedocs.org/en/latest/)
+* Eclipse with CounterClockwise plug-in
+* while Emacs is very popular within the Clojure community
+
 ## Test frameworks
 
 * [Midje](https://github.com/marick/Midje) _the one I choosed_
