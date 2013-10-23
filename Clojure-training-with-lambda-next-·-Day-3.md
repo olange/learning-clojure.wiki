@@ -259,5 +259,36 @@ Even better
 
 To avoid the boilerplate in `(Delay. slow-drink nil)`, one can define a macro.
 
+We want to produce this
+
 ```
+(ddelay
+  (fn []
+    (prn "About to take a drink")
+    (Thread/sleep 1000)
+    (prn "Drink consumed")))
+```
+
+Given this input:
+
+```
+(mdelay
+  (prn "About to take a drink")
+  (Thread/sleep 1000)
+  (prn "Drink consumed"))
+```
+
+We can write simple macros using back-tick \` and a code template; tilda ~ to insert a named placeholder, or tilda-at ~@ to do the same und unslice a code block (which comes as a sequence of «instructions»):
+
+```
+(defmacro mdelay [& body]
+  `(ddelay
+    (fn []
+      ~@body))) ;; unspliced
+
+(macroexpand 
+  '(mdelay
+    (prn "About to take a drink")
+    (Thread/sleep 1000)
+    (prn "Drink consumed")))
 ```
