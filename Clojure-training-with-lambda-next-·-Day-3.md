@@ -292,3 +292,45 @@ We can write simple macros using back-tick \` and a code template; tilda ~ to in
     (Thread/sleep 1000)
     (prn "Drink consumed")))
 ```
+
+### Implementing the imply operator (=>)
+
+Our new imply operator is `=>`. Imply is `not(A) or B`. Truth table: 1 1 => 1, 0 0 => 1, 1 0 => 0, 0 1 => 1.
+
+Lets start implementing it as a function:
+
+```
+(defn implies [a b]
+ (or (not a) b))
+
+(implies false
+         (do (prn "hello")
+             true)))
+```
+
+As a function's arguments are evaluated at call time in Clojure, there is no way to short-circuit the evaluation using functions. But wait, with a macro, we can have short-circuiting:
+
+```
+(defmacro => [a b]
+  `(or (not ~a) ~b))
+
+(macroexpand-1 '(=> false true))
+=> (clojure.core/or (clojure.core/not false) true)
+```
+
+... because `or` itself is short-circuiting:
+
+```
+(source or)
+=> (defmacro or
+     "Evaluates exprs one at a time, from left to right. If a form
+     returns a logical true value, or returns that value and doesn't
+     evaluate any of the other expressions, otherwise it returns the
+     value of the last expression. (or) returns nil."
+     {:added "1.0"}
+     ([] nil)
+     ([x] x)
+     ([x & next]
+        `(let [or# ~x]
+           (if or# or# (or ~@next)))))
+```
