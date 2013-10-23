@@ -132,3 +132,15 @@ Closures which implement any interface/protocol closing over a lexical scope.
 
 (-> my-runnable Thread. .start)
 ``` 
+
+About the binding and the earmuffs: in the early times of Clojure, every variable was dynamic and could be rebound (maps for instance were rebound, for debugging purpose or other). Today the default is static, and one should use the `^:dynamic` type hint to define a dynamic variable.
+
+Earmuffs around a variable name is a syntax convention to signal that it is dynamic and might be rebound; the compiler complains if one tries to define a static variable with earmuffs:
+
+```
+(def *i-wanna-be-dynamic* 3) => compiler error
+(def ^:dynamic *i-wanna-be-dynamic* 3)
+```
+
+### Dynamic scope vs Lexical scope
+
