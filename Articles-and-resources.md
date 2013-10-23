@@ -62,3 +62,4 @@
 * [Criterium](https://github.com/hugoduncan/criterium) _benchmarking expression evaluation in Clojure_
 * [Logstash](http://logstash.net) _collect logs in an ElasticSearch engine and search them_
 * [Elastisch](http://clojureelasticsearch.info) _Clojure client for ElasticSearch_
+* [JOOQ](http://www.jooq.org) _the best way to write SQL in Java_
