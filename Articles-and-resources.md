@@ -24,6 +24,7 @@
 * [Korma](http://sqlkorma.com/) a DSL to work with RDBMs 
 * [ClojureScript](https://github.com/clojure/clojurescript/wiki) a subset of Clojure that translates to JavaScript
 * [Enlive](https://github.com/cgrand/enlive) a selector-based (à la CSS) templating library
+* [Prismatic Schema](https://github.com/Prismatic/schema) and [Prismatic Graph](https://github.com/Prismatic/plumbing)
 
 ## A few good articles on fundamentals
 
