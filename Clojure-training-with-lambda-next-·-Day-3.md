@@ -111,5 +111,24 @@ You can also inline protocols being extended when defining a record; it is then 
 (refill morning-tea)
 
 (use 'clojure.pprint)
-(pprint (ancestors morning-tea))
+(pprint (ancestors Tea))
+(pprint (ancestors Coffee))
 ```
+
+Christophe likes to use records because the efficiently pack data in memory. He's not using them to model business entities. Edmund used them for Java interop.
+
+## Reify
+
+Closures which implement any interface/protocol closing over a lexical scope.
+
+```
+(def my-runnable
+  (let [x :some-stuff
+  	    out *out*] ;; current value of output stream
+  	(reify Runnable
+  		(run [_]
+        (binding [*out* out]
+        	(println x))))))
+
+(-> my-runnable Thread. .start)
+``` 
