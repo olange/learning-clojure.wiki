@@ -408,15 +408,101 @@ About the macro stuff: « People come for macros in Clojure and stay for immutab
 
 About performance and profiling: « Get memory usage under control first, then go for CPU performance. Reducers and transients!/persistent! are your friends for efficient memory usage » says Christophe.
 
+Sequences are mostly used to build computational pipelines. But the build up a lot of intermediary values, which are using memory. Reducers avoid that.
+
 ***
 
 ## Reducers
 
-In the beginning there were sequences...
+In the beginning there were sequences... (afternoon stand-up here)
 
 ```
 (->> [1 2 3 4]
-     (map inc)
      (filter even?)
+     (map inc)
      (into #{}))
+```
+
+We are creating a new collection type from nothing than plain functions; its a blackbox where the only way to get to the content is to perform an operation on its content.
+
+A «functional collection» is a function of two arguments: a function and an initial value.
+
+```
+;; fcoll is a fn from f * init -> result
+
+;; fnil is the empty collection
+
+(defn fnil [f init]
+  init)
+
+;; we put a new element in front of our functional collection
+(defn fcons [fcoll x]
+  (fn [f init]
+    (fcoll f (f init x))))
+
+(defn freduce [f init fcoll]
+  (fcoll f init))
+
+(defn fcons [head tail]
+  (fn [f init]
+    (freduce f (f init head) tail)))
+
+;; we ask the empty collection to accumulate in a vector
+(freduce conj [] fnil) => []
+
+(freduce conj [] (fcons 3 fnil)) => [3]
+(freduce conj [] (fcons 4 (fcons 3 fnil))) => [4 3]
+
+
+(defn fcat [coll1 coll2]
+  (fn [f init]
+    (freduce f (freduce f init coll1) coll2)))
+
+(defn fmap [mf coll]
+  (fn [f init]
+    (freduce
+     (fn [acc x]
+       (f acc (mf x)))
+    init coll)))
+
+(fmap inc (fcons 1 (fcons 2 fnil)))
+(freduce conj [] *1)
+
+
+(defn ffilter [pred coll]
+  (fn [f init]
+    (freduce
+      (fn [acc x]
+        (if (pred x)
+          (f acc x)
+          acc))
+      init coll)))
+
+(ffilter odd? (fmap inc (fcons 1 (fcons 2 fnil))))
+(freduce conj [] *1)
+
+;; there is a pattern here, lets factor out the freduce function constructor
+
+(defn reducer [xf coll]
+  (fn [f init]
+    (freduce (xf f) init coll)))
+
+(defn fmap [mf coll]
+  (reducer
+    (fn [f]
+      (fn [acc x]
+        (f acc (mf x))))))
+
+(defn ffilter [pred coll]
+  (reducer
+    (fn [f]
+      (fn [acc x]
+        (if (pred x)
+          (f acc x)
+          acc)))
+    coll))
+
+(defn fcoll [coll]
+  (fn [f init]
+    (reduce f init coll)))
 ```
