@@ -583,7 +583,9 @@ Now Christophe is profiling with _Java VisualVM_, connected to the JVM that Ecli
 
 Within the Profiler's Memory settings, check _Record allocation stack traces_. Start profiling memory usage, run the program, take a snapshot. From the columns of the snapshot view, add the _Total Alloc. Obj._ column (rather than looking at _Live Bytes_ of _Live objects_).
 
-Looking at the memory usage (_Total Alloc. Obj._), one can see that `LazySeqs` take quite a lot of memory. We can do something about it by using records instead:
+Looking at the memory usage (_Total Alloc. Obj._), one can see that `LazySeqs` take quite a lot of memory. Right click on the entry and select _Show allocation stack traces_ to further investigate.
+
+We can do something about it by using records instead:
 
 ```
 (defrecord Cell [x y])
