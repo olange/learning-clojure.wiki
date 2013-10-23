@@ -615,8 +615,19 @@ Now we see memory usage has dropped significantly.
 
 The next thing using memory is the record equality comparison and hash code calculation. Christophe goes on using `deftype` and reimplementing equality comparison with Java interop.
 
+Fun: the first 128 long are allocated at startup, cached and always reused by the JVM:
+
+```
+(count (take-while true? (map identical? (range) (range))))
+=> 128
+``` 
+
 ### Beware the JVM settings when profiling
 
 The JVM started from Eclipse CCW has correct settings to do such profiling.
 
 Beware when profiling the JVM from Leiningen REPL: it gives less meaningful results per default, because Leiningen disables features/changes settings of the JVM, in order to start faster. One has to define the JVM settings correctly in `project.clj` before trying to profile in the REPL (with _Criterium_ for instance). 
+
+### In general
+
+Try to optimize locally first, using reducers, before changing your code to get more performance.
