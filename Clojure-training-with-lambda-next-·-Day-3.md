@@ -379,3 +379,13 @@ Unsplice the code block with ~@ and it'll be fine:
 (macroexpand-1 '(small-macro (prn "hello") (prn "bye")))
 => (do (prn "hello") (prn "bye"))
 ```
+
+It is considered bad practice to define names from within a macro; new symbol names should only be provided by the user. If you however need to store the result of a computation, use a pound # suffix after the name, which will generate a suffix to the symbol name, to avoid accidentally shadowing/capturing an existing symbol name:
+
+```
+(defmacro => [a b]
+  `(major (not ~a) ~b))
+
+(defmacro major [a b]
+  `(or (not ~a) ~b))
+```
