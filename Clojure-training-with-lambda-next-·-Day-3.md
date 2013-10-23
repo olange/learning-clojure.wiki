@@ -581,3 +581,24 @@ Now Christophe is profiling with _Java VisualVM_, connected to the JVM that Ecli
 ~ $ jvisualvm
 ```
 
+Within the Profiler settings, check _Record allocation stack traces_. Start profiling memory usage, run the program, take a snapshot. Looking at the memory usage, one can see that LazySeqs take quite a lot of memory. 
+
+```
+(defrecord Cell [x y])
+
+(defn neighbours [cell]
+  (for [dx [-1 0 1]
+        dy (if (zero? dx)
+              [-1 1]
+              [-1 0 1])]
+    (Cell. (+ (:x cell) dx) (+ (:y cell) dy))))
+
+(def worldC
+  (set
+    (map #(apply ->Cell %) world)))
+
+(dotimes [_ 5]
+  (time (nth (iterate step worldC) 1000)))
+``` 
+
+Now we see memory usage has dropped significantly.
