@@ -602,3 +602,5 @@ Within the Profiler settings, check _Record allocation stack traces_. Start prof
 ``` 
 
 Now we see memory usage has dropped significantly.
+
+JVM started from Eclipse CCW has correct settings to do such profiling. Profiling the JVM from Leiningen REPL gives less meaningful results, because Leiningen disables features/changes settings of the JVM, in order to start faster. One has to define the settings correctly within project.clj before trying to profile in the REPL (with _Criterium_ for instance). 
