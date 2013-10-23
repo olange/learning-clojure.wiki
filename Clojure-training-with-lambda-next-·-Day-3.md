@@ -613,7 +613,7 @@ We can do something about it by using records instead:
 
 Now we see memory usage has dropped significantly.
 
-The next thing using memory is the record equality comparison (Christophe goes on using `deftype` and reimplementing equality comparison using Java interop).
+The next thing using memory is the record equality comparison and hash code calculation. Christophe goes on using `deftype` and reimplementing equality comparison with Java interop.
 
 ### About the JVM settings
 
