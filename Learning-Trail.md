@@ -1,3 +1,7 @@
+I'm not maintaining this learning trail anymore. Since July 2014, I'm using Clojure on a daily basis, for the purpose of migrating sets of data (intricate graphs namely) from one system to another, and to assert the quality of these data sets.
+
+***
+
 ### 21-23.10.2013 · Lambda Next Clojure Training, Geneva
 
 * [Clojure Training](http://lambdanext.eu) with Christophe Grand and Edmund Jackson
