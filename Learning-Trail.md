@@ -1,4 +1,4 @@
-I'm not maintaining this learning trail anymore. Since July 2014, I'm using Clojure on a daily basis, for the purpose of migrating sets of data (intricate graphs namely) from one system to another, and to assert the quality of these data sets.
+I'm not maintaining this learning trail for now. Since the summer of 2013, I'm using and programming Clojure almost on a daily basis, for the purpose of migrating sets of data (graphs namely) — and although I'm learning every day, I do not manage to track the discoveries currently.
 
 ***
 
