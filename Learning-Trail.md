@@ -1,6 +1,16 @@
-I'm not maintaining this learning trail for now. Since the summer of 2013, I'm using and programming Clojure almost on a daily basis, for the purpose of migrating sets of data (graphs namely) — and although I'm learning every day, I do not manage to track the discoveries currently.
+I'm not maintaining this learning trail, although I'm learning every day about Clojure. Since the summer of 2013, I'm using and programming Clojure on a daily basis — for the purpose of migrating sets of data mostly, graphs namely — but I'm not tracking my discoveries anymore. By lack of time. I apologize.
 
 ***
+
+### 23-24.01.2015 · Top-down style testing with Midge
+
+* [Clojure TDD demo (Robozzle)]() _video, 43 min._ Brian Marick demonstrates TDD in Clojure
+using a top-down style and greater abstraction, implementing the [Robozzle](http://vimeo.com/8445870) game
+* [The idea behind top down development](https://github.com/marick/Midje/wiki/The-idea-behind-top-down-development)
+* [Describing one checkable's prerequisites](https://github.com/marick/Midje/wiki/Describing-one-checkable%27s-prerequisites)
+* [Metaconstants](https://github.com/marick/Midje/wiki/Metaconstants)
+* [Top down testing](https://github.com/marick/Midje/wiki/Top-down-testing)
+* [Midje – A tutorial introduction](https://github.com/marick/Midje/wiki/A-tutorial-introduction) _the link «Top-down development and the logical structure of programs» at the end leads to the top-down style of testing_
 
 ### 21-23.10.2013 · Lambda Next Clojure Training, Geneva
 
