@@ -1,8 +1,8 @@
-I'm not maintaining this learning trail, although I'm learning every day about Clojure. Since the summer of 2013, I'm using and programming Clojure on a daily basis — for the purpose of migrating sets of data mostly, graphs namely — but I'm not tracking my discoveries anymore. By lack of time. I apologize.
+I'm not maintaining this learning trail currently, although I'm learning every day about Clojure. Since the summer of 2013, I'm using and programming Clojure on a daily basis — for the purpose of migrating sets of data mostly, graphs namely — but I'm not tracking my discoveries anymore. By lack of time. I apologize.
 
 ***
 
-### 23-24.01.2015 · Top-down style testing with Midge
+### 23-24.01.2015 · Top-down style testing with Midje
 
 * [Clojure TDD demo (Robozzle)]() _video, 43 min._ Brian Marick demonstrates TDD in Clojure
 using a top-down style and greater abstraction, implementing the [Robozzle](http://vimeo.com/8445870) game
