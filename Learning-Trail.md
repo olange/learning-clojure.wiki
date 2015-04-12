@@ -1,6 +1,15 @@
-I'm not maintaining this learning trail currently, although I'm learning every day about Clojure. Since the summer of 2013, I'm using and programming Clojure on a daily basis — for the purpose of migrating sets of data mostly, graphs namely — but I'm not tracking my discoveries anymore. By lack of time. I apologize.
+I'm not maintaining this learning trail actively. Still I'm learning every day about Clojure.
 
 ***
+
+### 11-12.04.2015 · Fragments
+
+* [Traversing, iterating, visiting trees in Clojure](http://stackoverflow.com/questions/14854780/traversing-iterating-visiting-trees-in-clojure): [clojure.zip](http://clojure.github.io/clojure/clojure.zip-api.html), [clojure.walk](http://clojuredocs.org/clojure.walk), [tree-seq](http://clojuredocs.org/clojure.core/tree-seq) and [Tree visitors in Clojure](http://www.ibm.com/developerworks/library/j-treevisit/index.html) (IBM developerWorks, Alex Miller)
+* [The Joy of Clojure](http://www.joyofclojure.com) Chapter 17 (pp. 423-436 + 447-454) _Clojure changes the way you think: Thinking in the domain, Testing, Error handling and debugging_
+
+### 08.04.2015 · Schema
+
+* Reread [Prismatic Schema](https://github.com/Prismatic/schema) description and examples in depth
 
 ### 23-24.01.2015 · Top-down style testing with Midje
 
