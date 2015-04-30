@@ -11,6 +11,10 @@
 * [Clojure.test](http://richhickey.github.io/clojure/clojure.test-api.html)
 * [Speclj](http://speclj.com)
 
+## Running
+
+* [Himera](http://himera.herokuapp.com/index.html) _ClojureScript compiler as web service_, allowing to execute Clojure code interactively, online, without installing anything; from an iPad for instance
+
 ## Documentation tools
 
 * [Marginalia](https://github.com/fogus/marginalia) «_Ultra-lightweight literate programming_ for Clojure and ClojureScript inspired by docco»
