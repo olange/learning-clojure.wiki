@@ -2,6 +2,14 @@ I'm not maintaining this learning trail actively. Still I'm learning every day a
 
 ***
 
+### 08.06.2015 · Paris
+
+* Restarted watching [Functional Programming using Java, Clojure and Scala](http://shop.oreilly.com/product/0636920030393.do) by Neal Ford, video 3h46m, O'Reilly Media
+
+### 23-25.04.2015 · Island
+
+* Watched [Clojure Inside Out](http://shop.oreilly.com/product/0636920030409.do) by Stuart Halloway and Neal Ford, video 5h52m, O'Reilly Media
+
 ### 11-12.04.2015 · Fragments
 
 * [Traversing, iterating, visiting trees in Clojure](http://stackoverflow.com/questions/14854780/traversing-iterating-visiting-trees-in-clojure): [clojure.zip](http://clojure.github.io/clojure/clojure.zip-api.html), [clojure.walk](http://clojuredocs.org/clojure.walk), [tree-seq](http://clojuredocs.org/clojure.core/tree-seq) and [Tree visitors in Clojure](http://www.ibm.com/developerworks/library/j-treevisit/index.html) (IBM developerWorks, Alex Miller)
