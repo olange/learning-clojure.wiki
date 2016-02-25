@@ -2,6 +2,14 @@ I'm not maintaining this learning trail actively. Still I'm learning every day a
 
 ***
 
+### 19-25.02.2015 · Lausanne, Geneva
+
+# Datomic and Datascript
+
+* [Datomic Information Model](http://www.infoq.com/articles/Datomic-Information-Model) _Rich Hickey, InfoQ, 01.02.2013_
+* [Datomic Schema](http://docs.datomic.com/schema.html), [Datomic Entities](http://docs.datomic.com/entities.html), [Datomic Glossary](http://docs.datomic.com/glossary.html)
+* [A shallow dive into DataScript internals](http://tonsky.me/blog/datascript-internals/) _Nikita Prokopov (@tonsky), 23.02.2015_
+
 ### 08.06.2015 · Paris
 
 * Restarted watching [Functional Programming using Java, Clojure and Scala](http://shop.oreilly.com/product/0636920030393.do) by Neal Ford, video 3h46m, O'Reilly Media
