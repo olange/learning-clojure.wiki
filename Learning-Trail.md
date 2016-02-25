@@ -2,7 +2,7 @@ I'm not maintaining this learning trail actively. Still I'm learning every day a
 
 ***
 
-### 19-25.02.2015 · Lausanne, Geneva
+### 19-25.02.2016 · Lausanne, Geneva
 
 Datomic and Datascript
 
@@ -14,7 +14,7 @@ Datomic and Datascript
 
 * Restarted watching [Functional Programming using Java, Clojure and Scala](http://shop.oreilly.com/product/0636920030393.do) by Neal Ford, video 3h46m, O'Reilly Media
 
-### 23-25.04.2015 · Island
+### 23-25.04.2015 · Iceland
 
 * Watched [Clojure Inside Out](http://shop.oreilly.com/product/0636920030409.do) by Stuart Halloway and Neal Ford, video 5h52m, O'Reilly Media
 
