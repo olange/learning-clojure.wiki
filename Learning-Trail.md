@@ -1,4 +1,4 @@
-I'm not maintaining this learning trail actively. Still I'm learning every day about Clojure. See also the [Datomic Learning Trail](Datomic-Learning-Trail.md)
+I'm not maintaining this learning trail actively. Still I'm learning every day about Clojure. See also the [Datomic Learning Trail](Datomic-Learning-Trail).
 
 ***
 
