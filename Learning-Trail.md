@@ -1,24 +1,16 @@
-I'm not maintaining this learning trail actively. Still I'm learning every day about Clojure.
+I'm not maintaining this learning trail actively. Still I'm learning every day about Clojure. See also the [Datomic Learning Trail](Datomic-Learning-Trail.md)
 
 ***
 
-### 19-25.02.2016 · Lausanne, Geneva
+### 08.06.2015 · Video «Functional Programming» (Paris)
 
-Datomic and Datascript
+* Watched [Functional Programming using Java, Clojure and Scala](http://shop.oreilly.com/product/0636920030393.do) by Neal Ford, video 3h46m, O'Reilly Media
 
-* [Datomic Information Model](http://www.infoq.com/articles/Datomic-Information-Model) _Rich Hickey, InfoQ, 01.02.2013_
-* [Datomic Schema](http://docs.datomic.com/schema.html), [Datomic Entities](http://docs.datomic.com/entities.html), [Datomic Glossary](http://docs.datomic.com/glossary.html)
-* [A shallow dive into DataScript internals](http://tonsky.me/blog/datascript-internals/) _Nikita Prokopov (@tonsky), 23.02.2015_
-
-### 08.06.2015 · Paris
-
-* Restarted watching [Functional Programming using Java, Clojure and Scala](http://shop.oreilly.com/product/0636920030393.do) by Neal Ford, video 3h46m, O'Reilly Media
-
-### 23-25.04.2015 · Iceland
+### 23-25.04.2015 · Video «Clojure Inside Out» (Iceland)
 
 * Watched [Clojure Inside Out](http://shop.oreilly.com/product/0636920030409.do) by Stuart Halloway and Neal Ford, video 5h52m, O'Reilly Media
 
-### 11-12.04.2015 · Fragments
+### 11-12.04.2015 · Fragments (Iceland)
 
 * [Traversing, iterating, visiting trees in Clojure](http://stackoverflow.com/questions/14854780/traversing-iterating-visiting-trees-in-clojure): [clojure.zip](http://clojure.github.io/clojure/clojure.zip-api.html), [clojure.walk](http://clojuredocs.org/clojure.walk), [tree-seq](http://clojuredocs.org/clojure.core/tree-seq) and [Tree visitors in Clojure](http://www.ibm.com/developerworks/library/j-treevisit/index.html) (IBM developerWorks, Alex Miller)
 * [The Joy of Clojure](http://www.joyofclojure.com) Chapter 17 (pp. 423-436 + 447-454) _Clojure changes the way you think: Thinking in the domain, Testing, Error handling and debugging_
