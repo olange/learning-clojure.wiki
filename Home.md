@@ -1,4 +1,6 @@
-[Learning Trail](wiki/Learning-Trail) _Sessions d'étude et points examinés_
+[Clojure Learning Trail](wiki/Learning-Trail) _Sessions d'étude et points examinés_
+
+[Datomic Learning Trail](wiki/Datomic-Learning-Trail) _Sessions d'étude et points examinés_
 
 [Clojure Training with Lambda Next](wiki/Clojure-Training-with-Lambda-Next-·-Day-1) _Workshop Clojure à Genève avec Christophe Grand et Edmund Jackson_
 
