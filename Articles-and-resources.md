@@ -36,8 +36,9 @@
 ## The exciting enterprise technologies
 
 * [Datomic](http://www.datomic.com/)
-* [Storm](http://www.infoq.com/presentations/Storm-Distributed-and-Fault-tolerant-Real-time-Computation)
 * [The Datomic Information Model](http://www.infoq.com/articles/Datomic-Information-Model) Rich Hickey, 01.02.2013
+* [Storm](http://www.infoq.com/presentations/Storm-Distributed-and-Fault-tolerant-Real-time-Computation) Nathan Marz, 04.01.2013
+* [How Cognician uses Onyx](http://www.stuttaford.me/2016/01/15/how-cognician-uses-onyx/) Robert Stuttaford, 15.01.2016
 * [Avout IO](http://avout.io) _distributed implementation of Clojure's Multiversion Concurrency Control (MVCC) STM along with distributable, durable, and extendable versions of Clojure's Atom and Ref concurrency primitives; uses ZooKeeper to coordinate the updates_ 
 
 ## Reference books
